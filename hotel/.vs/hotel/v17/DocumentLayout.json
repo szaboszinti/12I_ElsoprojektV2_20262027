@@ -1,0 +1,103 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\szint\\Documents\\GitHub\\12I_ElsoprojektV2_20262027\\hotel\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{15CB7706-FA91-4163-98FF-B11525F14D15}|hotel.csproj|c:\\users\\szint\\documents\\github\\12i_elsoprojektv2_20262027\\hotel\\guestform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15CB7706-FA91-4163-98FF-B11525F14D15}|hotel.csproj|solutionrelative:guestform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15CB7706-FA91-4163-98FF-B11525F14D15}|hotel.csproj|c:\\users\\szint\\documents\\github\\12i_elsoprojektv2_20262027\\hotel\\guestform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15CB7706-FA91-4163-98FF-B11525F14D15}|hotel.csproj|solutionrelative:guestform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15CB7706-FA91-4163-98FF-B11525F14D15}|hotel.csproj|c:\\users\\szint\\documents\\github\\12i_elsoprojektv2_20262027\\hotel\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15CB7706-FA91-4163-98FF-B11525F14D15}|hotel.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15CB7706-FA91-4163-98FF-B11525F14D15}|hotel.csproj|c:\\users\\szint\\documents\\github\\12i_elsoprojektv2_20262027\\hotel\\guestform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{15CB7706-FA91-4163-98FF-B11525F14D15}|hotel.csproj|solutionrelative:guestform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15CB7706-FA91-4163-98FF-B11525F14D15}|hotel.csproj|c:\\users\\szint\\documents\\github\\12i_elsoprojektv2_20262027\\hotel\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{15CB7706-FA91-4163-98FF-B11525F14D15}|hotel.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GuestForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\szint\\Documents\\GitHub\\12I_ElsoprojektV2_20262027\\hotel\\GuestForm.Designer.cs",
+              "RelativeDocumentMoniker": "GuestForm.Designer.cs",
+              "ToolTip": "C:\\Users\\szint\\Documents\\GitHub\\12I_ElsoprojektV2_20262027\\hotel\\GuestForm.Designer.cs*",
+              "RelativeToolTip": "GuestForm.Designer.cs*",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAwGIAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T22:35:32.836Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GuestForm.cs",
+              "DocumentMoniker": "C:\\Users\\szint\\Documents\\GitHub\\12I_ElsoprojektV2_20262027\\hotel\\GuestForm.cs",
+              "RelativeDocumentMoniker": "GuestForm.cs",
+              "ToolTip": "C:\\Users\\szint\\Documents\\GitHub\\12I_ElsoprojektV2_20262027\\hotel\\GuestForm.cs",
+              "RelativeToolTip": "GuestForm.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAQwCoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T22:08:19.262Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\szint\\Documents\\GitHub\\12I_ElsoprojektV2_20262027\\hotel\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\szint\\Documents\\GitHub\\12I_ElsoprojektV2_20262027\\hotel\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T21:59:06.621Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GuestForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\szint\\Documents\\GitHub\\12I_ElsoprojektV2_20262027\\hotel\\GuestForm.cs",
+              "RelativeDocumentMoniker": "GuestForm.cs",
+              "ToolTip": "C:\\Users\\szint\\Documents\\GitHub\\12I_ElsoprojektV2_20262027\\hotel\\GuestForm.cs [Design]",
+              "RelativeToolTip": "GuestForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T21:56:26.321Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\szint\\Documents\\GitHub\\12I_ElsoprojektV2_20262027\\hotel\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\szint\\Documents\\GitHub\\12I_ElsoprojektV2_20262027\\hotel\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T21:52:48.98Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
