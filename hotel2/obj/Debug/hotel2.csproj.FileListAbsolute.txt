@@ -8,3 +8,4 @@ C:\Users\SzaboSzintia\Documents\GitHub\12I_ElsoprojektV2_20262027\hotel2\obj\Deb
 C:\Users\SzaboSzintia\Documents\GitHub\12I_ElsoprojektV2_20262027\hotel2\obj\Debug\hotel2.csproj.CoreCompileInputs.cache
 C:\Users\SzaboSzintia\Documents\GitHub\12I_ElsoprojektV2_20262027\hotel2\obj\Debug\hotel2.exe
 C:\Users\SzaboSzintia\Documents\GitHub\12I_ElsoprojektV2_20262027\hotel2\obj\Debug\hotel2.pdb
+C:\Users\SzaboSzintia\Documents\GitHub\12I_ElsoprojektV2_20262027\hotel2\obj\Debug\hotel2.Guest.resources
