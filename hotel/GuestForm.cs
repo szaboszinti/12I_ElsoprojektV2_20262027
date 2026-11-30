@@ -14,7 +14,7 @@ namespace hotel
 {
     public partial class GuestForm : Form
     {
-        private BindingList<Guest> guests = new BindingList<Guest>();
+        private BindingList<Guest> guest = new BindingList<Guest>();
         public GuestForm()
         {
             InitializeComponent();
@@ -30,16 +30,20 @@ namespace hotel
             else
             {
                 Guest guest = new Guest();
-                guest.ID = guests.Count + 1;
+                guest.ID = guest.Count + 1;
                 guest.Name = txtName.Text;
                 guest.Phone = txtPhone.Text;
                 guest.Email = txtEmail.Text;
-                guests.Add(guest);
+                guest.Add(guest);
                 StreamWriter sw = new StreamWriter("guests.csv", true);
                 sw.WriteLine(guest.ToString());
                 sw.Close();
             }
+
+            dataGridView1.DataSource = guest;
         }
+
         
+
     }
 }

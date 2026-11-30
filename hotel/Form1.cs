@@ -12,8 +12,14 @@ using System.IO;
 
 namespace hotel
 {
+    public partial class Form1 : Form
+    {
+        public Form1()
+        {
+            InitializeComponent();
+        }
 
-    public class Guest
+        public class Guest
     {
         public int ID { get; set; }
         public string Name { get; set; }
@@ -25,16 +31,11 @@ namespace hotel
             return this.ID + ";" + this.Name + ";" + this.Phone + ";" + this.Email;
         }
     }
-    public partial class Form1 : Form
-    {
-        public Form1()
-        {
-            InitializeComponent();
-        }
+    
 
         private void btnGuest_Click(object sender, EventArgs e)
         {
-            
+            new GuestForm().Show();
         }
     }
 }
