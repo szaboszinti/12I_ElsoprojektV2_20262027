@@ -20,21 +20,34 @@ namespace hotel
             InitializeComponent();
         }
 
+        public class Guest
+        {
+            public int ID { get; set; }
+            public string Name { get; set; }
+            public string Phone { get; set; }
+            public string Email { get; set; }
+
+            public string ToString()
+            {
+                return this.ID + ";" + this.Name + ";" + this.Phone + ";" + this.Email;
+            }
+        }
+
         private void btnAdd_Click(object sender, EventArgs e)
         {
-            if(txtID.Text == "" || txtName.Text == "" || txtPhone.Text == "" || txtEmail.Text == "")
+            if (txtID.Text == "" || txtName.Text == "" || txtPhone.Text == "" || txtEmail.Text == "")
             {
                 MessageBox.Show("Kérem töltse ki az összes mezőt!");
                 return;
             }
             else
             {
-                Guest guest = new Guest();
-                guest.ID = guest.Count + 1;
-                guest.Name = txtName.Text;
-                guest.Phone = txtPhone.Text;
-                guest.Email = txtEmail.Text;
-                guest.Add(guest);
+                Guest g = new Guest();
+                g.ID = guest.Count + 1;
+                g.Name = txtName.Text;
+                g.Phone = txtPhone.Text;
+                g.Email = txtEmail.Text;
+                guest.Add(g);
                 StreamWriter sw = new StreamWriter("guests.csv", true);
                 sw.WriteLine(guest.ToString());
                 sw.Close();
@@ -43,7 +56,22 @@ namespace hotel
             dataGridView1.DataSource = guest;
         }
 
-        
 
+        private void GuestForm_Load(object sender, EventArgs e)
+        {
+            string[] s = File.ReadAllLines("guests.csv");
+            for (int i = 0; i < s.Length; i++)
+            {
+                string[] d = s[i].Split(';');
+                Guest g = new Guest();
+                g.ID = int.Parse(d[0]);
+                g.Name = d[1];
+                g.Phone = d[2];
+                g.Email = d[3];
+                guest.Add(g);
+            }
+
+            dataGridView1.DataSource = guest;
+        }
     }
 }

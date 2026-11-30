@@ -19,23 +19,19 @@ namespace hotel
             InitializeComponent();
         }
 
-        public class Guest
-    {
-        public int ID { get; set; }
-        public string Name { get; set; }
-        public string Phone { get; set; }
-        public string Email { get; set; }
-
-        public string ToString()
-        {
-            return this.ID + ";" + this.Name + ";" + this.Phone + ";" + this.Email;
-        }
-    }
-    
-
         private void btnGuest_Click(object sender, EventArgs e)
         {
             new GuestForm().Show();
+        }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            new RoomForm().Show();
+        }
+
+        private void btnBooking_Click(object sender, EventArgs e)
+        {
+            new BookingForm().Show();
         }
     }
 }
