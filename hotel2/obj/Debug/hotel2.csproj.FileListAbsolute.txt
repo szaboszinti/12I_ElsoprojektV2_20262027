@@ -14,7 +14,6 @@ C:\Users\szint\Documents\GitHub\12I_ElsoprojektV2_20262027\hotel2\bin\Debug\hote
 C:\Users\szint\Documents\GitHub\12I_ElsoprojektV2_20262027\hotel2\bin\Debug\hotel2.pdb
 C:\Users\szint\Documents\GitHub\12I_ElsoprojektV2_20262027\hotel2\obj\Debug\hotel2.csproj.AssemblyReference.cache
 C:\Users\szint\Documents\GitHub\12I_ElsoprojektV2_20262027\hotel2\obj\Debug\hotel2.exe.config
-C:\Users\szint\Documents\GitHub\12I_ElsoprojektV2_20262027\hotel2\obj\Debug\hotel2.Vendeg.resources
 C:\Users\szint\Documents\GitHub\12I_ElsoprojektV2_20262027\hotel2\obj\Debug\hotel2.Guest.resources
 C:\Users\szint\Documents\GitHub\12I_ElsoprojektV2_20262027\hotel2\obj\Debug\hotel2.Properties.Resources.resources
 C:\Users\szint\Documents\GitHub\12I_ElsoprojektV2_20262027\hotel2\obj\Debug\hotel2.csproj.GenerateResource.cache
@@ -22,3 +21,5 @@ C:\Users\szint\Documents\GitHub\12I_ElsoprojektV2_20262027\hotel2\obj\Debug\hote
 C:\Users\szint\Documents\GitHub\12I_ElsoprojektV2_20262027\hotel2\obj\Debug\hotel2.exe
 C:\Users\szint\Documents\GitHub\12I_ElsoprojektV2_20262027\hotel2\obj\Debug\hotel2.pdb
 C:\Users\szint\Documents\GitHub\12I_ElsoprojektV2_20262027\hotel2\obj\Debug\hotel2.Room.resources
+C:\Users\szint\Documents\GitHub\12I_ElsoprojektV2_20262027\hotel2\obj\Debug\hotel2.Booking.resources
+C:\Users\szint\Documents\GitHub\12I_ElsoprojektV2_20262027\hotel2\obj\Debug\hotel2.Form1.resources

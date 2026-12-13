@@ -16,7 +16,19 @@ namespace hotel2
 {
     public partial class Guest : Form
     {
-        private BindingList<Vendeg> guests = new BindingList<Vendeg>();
+        public class Vendeg
+        {
+            public int ID { get; set; }
+            public string Name { get; set; }
+            public string Phone { get; set; }
+            public string Email { get; set; }
+
+            public override string ToString()
+            {
+                return this.ID + ";" + this.Name + ";" + this.Phone + ";" + this.Email;
+            }
+        }
+        public static BindingList<Guest.Vendeg> guests = new BindingList<Guest.Vendeg>();
         int index;
         public Guest()
         {

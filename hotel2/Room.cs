@@ -14,7 +14,21 @@ namespace hotel2
 {
     public partial class Room : Form
     {
-        private BindingList<Szoba> rooms = new BindingList<Szoba>();
+        public class Szoba
+        {
+            public int RoomNumber { get; set; }
+            public string Type { get; set; }
+            public int Capacity { get; set; }
+            public decimal PricePerNight { get; set; }
+            public string Equipment { get; set; }
+            public bool IsActive { get; set; }
+            public override string ToString()
+            {
+                return this.RoomNumber + ";" + this.Type + ";" + this.Capacity + ";" + this.PricePerNight + ";" + this.Equipment + ";" + this.IsActive;
+            }
+        }
+
+        public static BindingList<Room.Szoba> rooms = new BindingList<Room.Szoba>();
         int index;
         public Room()
         {
