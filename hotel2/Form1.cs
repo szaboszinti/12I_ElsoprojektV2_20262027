@@ -10,6 +10,18 @@ using System.Windows.Forms;
 
 namespace hotel2
 {
+    public class Vendeg
+    {
+        public int ID { get; set; }
+        public string Name { get; set; }
+        public string Phone { get; set; }
+        public string Email { get; set; }
+
+        public string ToString()
+        {
+            return this.ID + ";" + this.Name + ";" + this.Phone + ";" + this.Email;
+        }
+    }
     public partial class Form1 : Form
     {
         public Form1()
