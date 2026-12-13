@@ -21,3 +21,4 @@ C:\Users\szint\Documents\GitHub\12I_ElsoprojektV2_20262027\hotel2\obj\Debug\hote
 C:\Users\szint\Documents\GitHub\12I_ElsoprojektV2_20262027\hotel2\obj\Debug\hotel2.csproj.CoreCompileInputs.cache
 C:\Users\szint\Documents\GitHub\12I_ElsoprojektV2_20262027\hotel2\obj\Debug\hotel2.exe
 C:\Users\szint\Documents\GitHub\12I_ElsoprojektV2_20262027\hotel2\obj\Debug\hotel2.pdb
+C:\Users\szint\Documents\GitHub\12I_ElsoprojektV2_20262027\hotel2\obj\Debug\hotel2.Room.resources
