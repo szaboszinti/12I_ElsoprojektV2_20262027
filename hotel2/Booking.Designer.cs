@@ -108,6 +108,7 @@
             this.btnEdit.TabIndex = 6;
             this.btnEdit.Text = "Módosítás";
             this.btnEdit.UseVisualStyleBackColor = true;
+            this.btnEdit.Click += new System.EventHandler(this.btnEdit_Click);
             // 
             // btnDelete
             // 
@@ -127,6 +128,7 @@
             this.btnSave.TabIndex = 8;
             this.btnSave.Text = "Mentés";
             this.btnSave.UseVisualStyleBackColor = true;
+            this.btnSave.Click += new System.EventHandler(this.btnSave_Click);
             // 
             // btnSearch
             // 
@@ -136,6 +138,7 @@
             this.btnSearch.TabIndex = 9;
             this.btnSearch.Text = "Keresés";
             this.btnSearch.UseVisualStyleBackColor = true;
+            this.btnSearch.Click += new System.EventHandler(this.btnSearch_Click);
             // 
             // btnClear
             // 
@@ -145,6 +148,7 @@
             this.btnClear.TabIndex = 10;
             this.btnClear.Text = "Vissza";
             this.btnClear.UseVisualStyleBackColor = true;
+            this.btnClear.Click += new System.EventHandler(this.btnClear_Click);
             // 
             // label1
             // 
@@ -258,6 +262,7 @@
             this.Controls.Add(this.dataGridView1);
             this.Name = "Booking";
             this.Text = "Booking";
+            this.Load += new System.EventHandler(this.Booking_Load);
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();

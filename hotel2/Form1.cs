@@ -37,5 +37,13 @@ namespace hotel2
             Booking booking = new Booking();
             booking.Show();
         }
+
+        private void button4_Click(object sender, EventArgs e)
+        {
+            
+            Statistika stat = new Statistika();
+            stat.Show();
+        }
     }
+    
 }
