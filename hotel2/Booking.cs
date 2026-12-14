@@ -27,7 +27,25 @@ namespace hotel2
 
         BindingList<Bookings> bookings = new BindingList<Bookings>();
         int index;
-        
+
+        public static void SaveBookings(BindingList<Bookings> bookings)
+        {
+            StreamWriter sw = new StreamWriter("foglalasok.cs");
+            sw.WriteLine("Id;GuestId;RoomNumber;CheckIn;CheckOut;GuestCount;TotalPrice");
+            foreach (Bookings f in bookings)
+            {
+                sw.WriteLine(
+                    f.ID + ";" +
+                    f.GuestID + ";" +
+                    f.RoomNumber + ";" +
+                    f.CheckIn.ToString("yyyy-MM-dd") + ";" +
+                    f.CheckOut.ToString("yyyy-MM-dd") + ";" +
+                    f.NumberOfGuests + ";" +
+                    f.TotalPrice);
+            }
+            sw.Close();
+        }
+
         public Booking()
         {
             
@@ -134,7 +152,7 @@ namespace hotel2
             bookings[index].CheckOut = dtpCheckOut.Value.Date;
             bookings[index].NumberOfGuests = int.Parse(txtGuestCount.Text);
 
-            //SaveRooms();
+            SaveBookings(bookings);
             dataGridView1.DataSource = null;
             dataGridView1.DataSource = bookings;
 
@@ -287,7 +305,7 @@ namespace hotel2
             int index = dataGridView1.SelectedRows[0].Index;
 
             bookings.RemoveAt(index);
-            // SaveBookings();
+            SaveBookings(bookings);
 
 
             dataGridView1.DataSource = null;

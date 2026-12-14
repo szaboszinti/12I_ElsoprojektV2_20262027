@@ -8,6 +8,7 @@ C:\Users\SzaboSzintia\Documents\GitHub\12I_ElsoprojektV2_20262027\hotel2\obj\Deb
 C:\Users\SzaboSzintia\Documents\GitHub\12I_ElsoprojektV2_20262027\hotel2\obj\Debug\hotel2.csproj.CoreCompileInputs.cache
 C:\Users\SzaboSzintia\Documents\GitHub\12I_ElsoprojektV2_20262027\hotel2\obj\Debug\hotel2.exe
 C:\Users\SzaboSzintia\Documents\GitHub\12I_ElsoprojektV2_20262027\hotel2\obj\Debug\hotel2.pdb
+<<<<<<< Updated upstream
 C:\Users\SzaboSzintia\Documents\GitHub\12I_ElsoprojektV2_20262027\hotel2\obj\Debug\hotel2.Guest.resources
 C:\Users\szint\Documents\GitHub\12I_ElsoprojektV2_20262027\hotel2\bin\Debug\hotel2.exe.config
 C:\Users\szint\Documents\GitHub\12I_ElsoprojektV2_20262027\hotel2\bin\Debug\hotel2.exe
@@ -23,3 +24,18 @@ C:\Users\szint\Documents\GitHub\12I_ElsoprojektV2_20262027\hotel2\obj\Debug\hote
 C:\Users\szint\Documents\GitHub\12I_ElsoprojektV2_20262027\hotel2\obj\Debug\hotel2.Room.resources
 C:\Users\szint\Documents\GitHub\12I_ElsoprojektV2_20262027\hotel2\obj\Debug\hotel2.Booking.resources
 C:\Users\szint\Documents\GitHub\12I_ElsoprojektV2_20262027\hotel2\obj\Debug\hotel2.Form1.resources
+=======
+C:\Users\ArkiDavid\Documents\GitHub\12I_ElsoprojektV2_20262027\hotel2\bin\Debug\hotel2.exe.config
+C:\Users\ArkiDavid\Documents\GitHub\12I_ElsoprojektV2_20262027\hotel2\bin\Debug\hotel2.exe
+C:\Users\ArkiDavid\Documents\GitHub\12I_ElsoprojektV2_20262027\hotel2\bin\Debug\hotel2.pdb
+C:\Users\ArkiDavid\Documents\GitHub\12I_ElsoprojektV2_20262027\hotel2\obj\Debug\hotel2.csproj.AssemblyReference.cache
+C:\Users\ArkiDavid\Documents\GitHub\12I_ElsoprojektV2_20262027\hotel2\obj\Debug\hotel2.Form1.resources
+C:\Users\ArkiDavid\Documents\GitHub\12I_ElsoprojektV2_20262027\hotel2\obj\Debug\hotel2.Properties.Resources.resources
+C:\Users\ArkiDavid\Documents\GitHub\12I_ElsoprojektV2_20262027\hotel2\obj\Debug\hotel2.csproj.GenerateResource.cache
+C:\Users\ArkiDavid\Documents\GitHub\12I_ElsoprojektV2_20262027\hotel2\obj\Debug\hotel2.csproj.CoreCompileInputs.cache
+C:\Users\ArkiDavid\Documents\GitHub\12I_ElsoprojektV2_20262027\hotel2\obj\Debug\hotel2.exe
+C:\Users\ArkiDavid\Documents\GitHub\12I_ElsoprojektV2_20262027\hotel2\obj\Debug\hotel2.pdb
+C:\Users\ArkiDavid\Documents\GitHub\12I_ElsoprojektV2_20262027\hotel2\obj\Debug\hotel2.Guest.resources
+>>>>>>> Stashed changes
+C:\Users\ArkiDavid\Documents\GitHub\12I_ElsoprojektV2_20262027\hotel2\obj\Debug\hotel2.Booking.resources
+C:\Users\ArkiDavid\Documents\GitHub\12I_ElsoprojektV2_20262027\hotel2\obj\Debug\hotel2.Room.resources
