@@ -3,20 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\ArkiDavid\\Documents\\GitHub\\12I_ElsoprojektV2_20262027\\hotel2\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{863399DE-9C2E-4004-BEE6-EB46B12694BB}|hotel2.csproj|c:\\users\\arkidavid\\documents\\github\\12i_elsoprojektv2_20262027\\hotel2\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{863399DE-9C2E-4004-BEE6-EB46B12694BB}|hotel2.csproj|solutionrelative:form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{863399DE-9C2E-4004-BEE6-EB46B12694BB}|hotel2.csproj|c:\\users\\arkidavid\\documents\\github\\12i_elsoprojektv2_20262027\\hotel2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{863399DE-9C2E-4004-BEE6-EB46B12694BB}|hotel2.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
       "AbsoluteMoniker": "D:0:0:{863399DE-9C2E-4004-BEE6-EB46B12694BB}|hotel2.csproj|c:\\users\\arkidavid\\documents\\github\\12i_elsoprojektv2_20262027\\hotel2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{863399DE-9C2E-4004-BEE6-EB46B12694BB}|hotel2.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{863399DE-9C2E-4004-BEE6-EB46B12694BB}|hotel2.csproj|C:\\Users\\ArkiDavid\\Documents\\GitHub\\12I_ElsoprojektV2_20262027\\hotel2\\guest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{863399DE-9C2E-4004-BEE6-EB46B12694BB}|hotel2.csproj|solutionrelative:guest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{863399DE-9C2E-4004-BEE6-EB46B12694BB}|hotel2.csproj|c:\\users\\arkidavid\\documents\\github\\12i_elsoprojektv2_20262027\\hotel2\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{863399DE-9C2E-4004-BEE6-EB46B12694BB}|hotel2.csproj|solutionrelative:form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{863399DE-9C2E-4004-BEE6-EB46B12694BB}|hotel2.csproj|c:\\users\\arkidavid\\documents\\github\\12i_elsoprojektv2_20262027\\hotel2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{863399DE-9C2E-4004-BEE6-EB46B12694BB}|hotel2.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{863399DE-9C2E-4004-BEE6-EB46B12694BB}|hotel2.csproj|C:\\Users\\ArkiDavid\\Documents\\GitHub\\12I_ElsoprojektV2_20262027\\hotel2\\guest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{863399DE-9C2E-4004-BEE6-EB46B12694BB}|hotel2.csproj|solutionrelative:guest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
       "AbsoluteMoniker": "D:0:0:{863399DE-9C2E-4004-BEE6-EB46B12694BB}|hotel2.csproj|c:\\users\\arkidavid\\documents\\github\\12i_elsoprojektv2_20262027\\hotel2\\booking.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -66,7 +66,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
@@ -91,8 +91,8 @@
               "Title": "Booking.Designer.cs",
               "DocumentMoniker": "C:\\Users\\ArkiDavid\\Documents\\GitHub\\12I_ElsoprojektV2_20262027\\hotel2\\Booking.Designer.cs",
               "RelativeDocumentMoniker": "Booking.Designer.cs",
-              "ToolTip": "C:\\Users\\ArkiDavid\\Documents\\GitHub\\12I_ElsoprojektV2_20262027\\hotel2\\Booking.Designer.cs*",
-              "RelativeToolTip": "Booking.Designer.cs*",
+              "ToolTip": "C:\\Users\\ArkiDavid\\Documents\\GitHub\\12I_ElsoprojektV2_20262027\\hotel2\\Booking.Designer.cs",
+              "RelativeToolTip": "Booking.Designer.cs",
               "ViewState": "AgIAAM0AAAAAAAAAAAAQwO0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-14T06:46:58.844Z",
@@ -100,7 +100,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
               "Title": "Form1.cs [Design]",
               "DocumentMoniker": "C:\\Users\\ArkiDavid\\Documents\\GitHub\\12I_ElsoprojektV2_20262027\\hotel2\\Form1.cs",
               "RelativeDocumentMoniker": "Form1.cs",
@@ -112,7 +112,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "Guest.cs [Design]",
               "DocumentMoniker": "C:\\Users\\ArkiDavid\\Documents\\GitHub\\12I_ElsoprojektV2_20262027\\hotel2\\Guest.cs",
               "RelativeDocumentMoniker": "Guest.cs",
@@ -137,13 +137,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "Form1.Designer.cs",
               "DocumentMoniker": "C:\\Users\\ArkiDavid\\Documents\\GitHub\\12I_ElsoprojektV2_20262027\\hotel2\\Form1.Designer.cs",
               "RelativeDocumentMoniker": "Form1.Designer.cs",
-              "ToolTip": "C:\\Users\\ArkiDavid\\Documents\\GitHub\\12I_ElsoprojektV2_20262027\\hotel2\\Form1.Designer.cs*",
-              "RelativeToolTip": "Form1.Designer.cs*",
-              "ViewState": "AgIAAEQAAAAAAAAAAAAQwGQAAAABAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\ArkiDavid\\Documents\\GitHub\\12I_ElsoprojektV2_20262027\\hotel2\\Form1.Designer.cs",
+              "RelativeToolTip": "Form1.Designer.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAuwHMAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-14T08:19:45.469Z",
               "EditorCaption": ""
@@ -154,8 +154,8 @@
               "Title": "Room.Designer.cs",
               "DocumentMoniker": "C:\\Users\\ArkiDavid\\Documents\\GitHub\\12I_ElsoprojektV2_20262027\\hotel2\\Room.Designer.cs",
               "RelativeDocumentMoniker": "Room.Designer.cs",
-              "ToolTip": "C:\\Users\\ArkiDavid\\Documents\\GitHub\\12I_ElsoprojektV2_20262027\\hotel2\\Room.Designer.cs*",
-              "RelativeToolTip": "Room.Designer.cs*",
+              "ToolTip": "C:\\Users\\ArkiDavid\\Documents\\GitHub\\12I_ElsoprojektV2_20262027\\hotel2\\Room.Designer.cs",
+              "RelativeToolTip": "Room.Designer.cs",
               "ViewState": "AgIAAMEAAAAAAAAAAAAQwOEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-30T10:56:30.642Z",
@@ -180,8 +180,8 @@
               "Title": "Guest.Designer.cs",
               "DocumentMoniker": "C:\\Users\\ArkiDavid\\Documents\\GitHub\\12I_ElsoprojektV2_20262027\\hotel2\\Guest.Designer.cs",
               "RelativeDocumentMoniker": "Guest.Designer.cs",
-              "ToolTip": "C:\\Users\\ArkiDavid\\Documents\\GitHub\\12I_ElsoprojektV2_20262027\\hotel2\\Guest.Designer.cs*",
-              "RelativeToolTip": "Guest.Designer.cs*",
+              "ToolTip": "C:\\Users\\ArkiDavid\\Documents\\GitHub\\12I_ElsoprojektV2_20262027\\hotel2\\Guest.Designer.cs",
+              "RelativeToolTip": "Guest.Designer.cs",
               "ViewState": "AgIAAKUAAAAAAAAAAAAQwMUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-14T08:22:10.83Z",
